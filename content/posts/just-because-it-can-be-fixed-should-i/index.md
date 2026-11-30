@@ -1,6 +1,7 @@
 ---
 title: "Just Because It Can Be Fixed, Should I?"
 date: 2026-11-28T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/just-because-can-fixed-should-i-shanti-benjamin-korporaal-gfi5c/"
 ---
 I was about 22.
 
@@ -135,3 +136,7 @@ And occasionally telling your inner process-improvement enthusiast to sit down.
 **APPARENTLY, NOT EVERY SPREADSHEET NEEDS TO BE RESCUED.**
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/just-because-can-fixed-should-i-shanti-benjamin-korporaal-gfi5c/).*

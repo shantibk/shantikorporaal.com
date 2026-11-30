@@ -3,6 +3,7 @@ title: "TROY: An Enterprise Transformation Program: Part 18"
 date: 2026-11-30T10:30:00+11:00
 series: ["TROY"]
 series_order: 18
+linkedinURL: "https://www.linkedin.com/pulse/troy-enterprise-transformation-program-part-18-benjamin-korporaal-hv6wc/"
 ---
 ### The Final Governance Meeting
 
@@ -125,3 +126,7 @@ But with Hector's funeral.
 **PROJECT STATUS: STILL ONGOING.**
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/troy-enterprise-transformation-program-part-18-benjamin-korporaal-hv6wc/).*

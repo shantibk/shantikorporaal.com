@@ -3,6 +3,7 @@ title: "TROY: My Reflection"
 date: 2026-12-01T10:30:00+11:00
 series: ["TROY"]
 series_order: 19
+linkedinURL: "https://www.linkedin.com/pulse/troy-my-reflection-shanti-benjamin-korporaal-jy3fc/"
 ---
 ### I Recruited an AI Homer Coach. Things Got Out of Hand.
 
@@ -183,3 +184,7 @@ The project is complete.
 **SURELY GETTING EVERYONE HOME WILL BE STRAIGHTFORWARD.**
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/troy-my-reflection-shanti-benjamin-korporaal-jy3fc/).*

@@ -11,16 +11,22 @@
   weight = 20
 
 [[main]]
-  name = "TROY"
+  name = "Series One: TROY"
   parent = "Series"
   pageRef = "series/troy"
   weight = 21
 
 [[main]]
+  name = "Series Two: The Odyssey"
+  parent = "Series"
+  pageRef = "series/the-odyssey"
+  weight = 22
+
+[[main]]
   name = "Recruiter Bot"
   parent = "Series"
   pageRef = "series/recruiter-bot"
-  weight = 22
+  weight = 23
 
 [[main]]
   name = "Portfolio"

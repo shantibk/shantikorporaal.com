@@ -1,6 +1,7 @@
 ---
 title: "She Was Afraid She'd Break the Computer"
 date: 2026-12-02T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/she-afraid-shed-break-computer-shanti-benjamin-korporaal-qarzc/"
 ---
 I was about 20 when a church board engaged me to help their bookkeeper transition from paper-based bookkeeping to MYOB.
 
@@ -93,3 +94,7 @@ That wasn't a lost customer.
 That was a job well done.
 
 😊
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/she-afraid-shed-break-computer-shanti-benjamin-korporaal-qarzc/).*

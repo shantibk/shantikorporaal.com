@@ -1,6 +1,7 @@
 ---
 title: "The Curse of Figuring It Out"
 date: 2026-12-03T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/curse-figuring-out-shanti-benjamin-korporaal-incbc/"
 ---
 During COVID, we were working from home, and like a lot of people in Sydney, we bought a 4WD.
 
@@ -123,3 +124,7 @@ Figuring things out IS the hobby.
 Everything else is just the subject matter.
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/curse-figuring-out-shanti-benjamin-korporaal-incbc/).*

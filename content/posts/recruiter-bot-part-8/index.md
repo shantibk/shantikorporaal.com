@@ -3,6 +3,7 @@ title: "Recruiter Bot: Part 8"
 date: 2026-12-04T10:30:00+11:00
 series: ["Recruiter Bot"]
 series_order: 8
+linkedinURL: "https://www.linkedin.com/pulse/recruiter-bot-part-8-shanti-benjamin-korporaal-vmyic/"
 ---
 ### Your Career Doesn't Stop Between Resumes
 
@@ -137,3 +138,7 @@ And future me?
 **HERE ARE THE RECEIPTS.**
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/recruiter-bot-part-8-shanti-benjamin-korporaal-vmyic/).*

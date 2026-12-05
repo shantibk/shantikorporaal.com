@@ -1,6 +1,7 @@
 ---
 title: "What Would Leo McGarry Do?"
 date: 2026-12-05T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/what-would-leo-mcgarry-do-shanti-benjamin-korporaal-1nsuc/"
 ---
 I started a new job.
 
@@ -99,3 +100,7 @@ He'd probably tell me to listen to Mrs Landingham.
 And close the laptop.
 
 🙄🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/what-would-leo-mcgarry-do-shanti-benjamin-korporaal-1nsuc/).*

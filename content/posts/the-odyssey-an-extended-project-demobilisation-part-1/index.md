@@ -3,6 +3,7 @@ title: "THE ODYSSEY: An Extended Project Demobilisation: Part 1"
 date: 2026-12-07T10:30:00+11:00
 series: ["The Odyssey"]
 series_order: 1
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-1-benjamin-korporaal-nna7c/"
 ---
 ### Did I Miss the Handover Meeting?
 
@@ -108,3 +109,7 @@ We're just trying to get everyone home now.
 🤣
 
 Welcome to *The Odyssey: An Extended Project Demobilisation*.
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-1-benjamin-korporaal-nna7c/).*

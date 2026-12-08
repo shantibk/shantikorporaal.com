@@ -3,6 +3,7 @@ title: "THE ODYSSEY: An Extended Project Demobilisation: Part 2"
 date: 2026-12-08T10:30:00+11:00
 series: ["The Odyssey"]
 series_order: 2
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-2-benjamin-korporaal-aymbc/"
 ---
 ### So Much for Business Continuity
 
@@ -133,3 +134,7 @@ He's going to take it offline, consult some subject matter experts, and conduct 
 🤣
 
 Perhaps we shouldn't leave it for another twenty years before the next one.
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-2-benjamin-korporaal-aymbc/).*

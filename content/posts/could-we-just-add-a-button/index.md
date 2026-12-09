@@ -1,6 +1,7 @@
 ---
 title: "Could We Just Add a Button?"
 date: 2026-12-09T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/could-we-just-add-button-shanti-benjamin-korporaal-okuef/"
 ---
 I've been working my way around a new app at work.
 
@@ -101,3 +102,8 @@ Although I suspect it's only a matter of time before somebody hears those famili
 **COULD WE JUST ADD A BUTTON?**
 
 😂
+
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/could-we-just-add-button-shanti-benjamin-korporaal-okuef/).*

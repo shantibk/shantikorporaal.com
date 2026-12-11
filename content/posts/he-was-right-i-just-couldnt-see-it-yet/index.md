@@ -1,6 +1,7 @@
 ---
 title: "He Was Right. I Just Couldn't See It Yet."
 date: 2026-12-10T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/he-right-i-just-couldnt-see-yet-shanti-benjamin-korporaal-cvwnc/"
 ---
 Have you ever been so immersed in solving a business problem that you've lost sight of the bigger picture?
 
@@ -105,3 +106,7 @@ Sometimes, the perspective we need most is the one we're least equipped to see f
 He was right.
 
 I just couldn't see it yet.
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/he-right-i-just-couldnt-see-yet-shanti-benjamin-korporaal-cvwnc/).*

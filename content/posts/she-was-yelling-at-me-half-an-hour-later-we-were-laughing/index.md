@@ -1,6 +1,7 @@
 ---
 title: "She Was Yelling at Me. Half an Hour Later, We Were Laughing."
 date: 2026-12-11T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/she-yelling-me-half-hour-later-we-were-laughing-benjamin-korporaal-vzbzc/"
 ---
 Well, that didn't go to plan.
 
@@ -113,3 +114,7 @@ I'm interested in solving problems.
 **I'd rather work with you than argue with you. We've got a ceiling to fix.**
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/she-yelling-me-half-hour-later-we-were-laughing-benjamin-korporaal-vzbzc/).*

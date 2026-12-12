@@ -1,6 +1,7 @@
 ---
 title: "Quantity is Not an Aesthetic."
 date: 2026-12-12T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/quantity-aesthetic-shanti-benjamin-korporaal-flkyc/"
 ---
 Everyone went home from my grandma's 100th birthday with a custom-printed mug featuring family photos.
 
@@ -142,3 +143,7 @@ So if you ask me to do the decorations, you do so at your own peril.
 You might even get a mug.
 
 😂
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/quantity-aesthetic-shanti-benjamin-korporaal-flkyc/).*

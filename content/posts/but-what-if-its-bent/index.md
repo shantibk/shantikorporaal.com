@@ -1,6 +1,7 @@
 ---
 title: "But What If It's Bent?"
 date: 2026-12-16T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/what-its-bent-shanti-benjamin-korporaal-ox3lc/"
 ---
 My Wi-Fi keeps dropping out.
 
@@ -81,3 +82,7 @@ But I'd rather that be a conscious decision than something we've simply stopped 
 Anyway, I should probably go and fix my Wi-Fi.
 
 😬
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/what-its-bent-shanti-benjamin-korporaal-ox3lc/).*

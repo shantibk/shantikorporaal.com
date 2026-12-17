@@ -3,6 +3,7 @@ title: "THE ODYSSEY: An Extended Project Demobilisation: Part 4"
 date: 2026-12-15T10:30:00+11:00
 series: ["The Odyssey"]
 series_order: 4
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-4-benjamin-korporaal-8mjzc/"
 ---
 ### I’ve Got the Information. Now What?
 
@@ -149,3 +150,7 @@ Curiosity got him this far.
 Now, what are we going to do with the information?
 
 🤔
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-4-benjamin-korporaal-8mjzc/).*

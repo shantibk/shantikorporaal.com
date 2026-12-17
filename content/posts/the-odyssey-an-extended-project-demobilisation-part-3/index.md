@@ -3,6 +3,7 @@ title: "THE ODYSSEY: An Extended Project Demobilisation: Part 3"
 date: 2026-12-14T10:30:00+11:00
 series: ["The Odyssey"]
 series_order: 3
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-3-benjamin-korporaal-xrqhc/"
 ---
 ### I Don’t Know. But I Know Who Might.
 
@@ -183,3 +184,7 @@ But we’ve got a plan.
 He’s actually a good little project starter, this Telemachus.
 
 😊
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-3-benjamin-korporaal-xrqhc/).*

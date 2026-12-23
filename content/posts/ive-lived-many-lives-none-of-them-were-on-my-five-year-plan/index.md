@@ -1,6 +1,7 @@
 ---
 title: "I've Lived Many Lives. None of Them Were on My Five-Year Plan."
 date: 2026-12-17T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/ive-lived-many-lives-none-them-were-my-five-year-plan-shanti-o1mxc/"
 ---
 I'm three and a half weeks into my new job.
 
@@ -121,3 +122,7 @@ No idea.
 I've only just discovered the new things Slack can do.
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/ive-lived-many-lives-none-them-were-my-five-year-plan-shanti-o1mxc/).*

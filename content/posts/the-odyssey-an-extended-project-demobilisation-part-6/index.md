@@ -1,6 +1,7 @@
 ---
 title: "THE ODYSSEY: An Extended Project Demobilisation: Part 6"
 date: 2026-12-22T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-6-benjamin-korporaal-qmw0c/"
 series: ["The Odyssey"]
 series_order: 6
 ---
@@ -129,3 +130,7 @@ And as far as I'm aware, I haven't upset the Earth-Shaker.
 So I'm already doing considerably better than Odysseus.
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-6-benjamin-korporaal-qmw0c/).*

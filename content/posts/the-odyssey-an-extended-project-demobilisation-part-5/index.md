@@ -1,6 +1,7 @@
 ---
 title: "THE ODYSSEY: An Extended Project Demobilisation: Part 5"
 date: 2026-12-21T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-5-benjamin-korporaal-jby7c/"
 series: ["The Odyssey"]
 series_order: 5
 ---
@@ -103,3 +104,7 @@ Unfortunately, nobody’s keeping him updated on what’s happening back at head
 And our project risk register has just acquired a rather significant new entry.
 
 😬
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-5-benjamin-korporaal-jby7c/).*

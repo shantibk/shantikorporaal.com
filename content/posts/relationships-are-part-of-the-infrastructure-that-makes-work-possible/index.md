@@ -1,6 +1,7 @@
 ---
 title: "Relationships Are Part of the Infrastructure That Makes Work Possible"
 date: 2026-12-18T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/relationships-part-infrastructure-makes-work-possible-shanti-v7dwc/"
 ---
 A plumber. A grumpy email. A receptionist.
 
@@ -125,3 +126,7 @@ Let’s have a laugh.
 And for goodness’ sake, let’s renew that bloody contract.
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/relationships-part-infrastructure-makes-work-possible-shanti-v7dwc/).*

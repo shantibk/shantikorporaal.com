@@ -1,6 +1,7 @@
 ---
 title: "My Normal Isn't Everyone Else's Normal"
 date: 2026-12-23T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/my-normal-isnt-everyone-elses-shanti-benjamin-korporaal-weiwc/"
 ---
 I was 34 years old when I finally understood why people go broke at Christmas.
 
@@ -203,3 +204,7 @@ But there will DEFINITELY be too much food.
 🤣
 
 Merry Christmas!
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/my-normal-isnt-everyone-elses-shanti-benjamin-korporaal-weiwc/).*

@@ -1,6 +1,7 @@
 ---
 title: "AI Understands My Ramblings. Unfortunately, Humans Don't."
 date: 2026-12-19T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/ai-understands-my-ramblings-unfortunately-humans-dont-shanti-av1tc/"
 ---
 I've noticed an interesting side effect of spending so much time talking to AI.
 
@@ -71,3 +72,7 @@ Perhaps I should occasionally give that particular mental muscle a little more e
 Anyway, guess who helped me structure this article?
 
 🤦‍♀️
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/ai-understands-my-ramblings-unfortunately-humans-dont-shanti-av1tc/).*

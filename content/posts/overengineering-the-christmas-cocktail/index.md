@@ -1,6 +1,7 @@
 ---
 title: "Overengineering the Christmas Cocktail"
 date: 2026-12-24T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/overengineering-christmas-cocktail-shanti-benjamin-korporaal-mlvbc/"
 ---
 There was a research and development phase.
 
@@ -145,3 +146,7 @@ Although I do suspect there's another crafting project in my future.
 🤣
 
 Merry Christmas!
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/overengineering-christmas-cocktail-shanti-benjamin-korporaal-mlvbc/).*

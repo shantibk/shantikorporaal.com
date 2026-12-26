@@ -1,6 +1,7 @@
 ---
 title: "I'm Saying Thank You to AI. Just in Case."
 date: 2026-12-26T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/im-saying-thank-you-ai-just-case-shanti-benjamin-korporaal-cfkqc/"
 ---
 I recently tried to stop being polite to AI.
 
@@ -127,3 +128,7 @@ So, what does your robot-uprising insurance policy look like?
 Personally, I think please and thank you sounds like a pretty good strategy.
 
 😂
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/im-saying-thank-you-ai-just-case-shanti-benjamin-korporaal-cfkqc/).*

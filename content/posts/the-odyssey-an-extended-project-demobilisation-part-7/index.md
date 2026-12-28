@@ -3,6 +3,7 @@ title: "THE ODYSSEY: An Extended Project Demobilisation: Part 7"
 date: 2026-12-28T10:30:00+11:00
 series: ["The Odyssey"]
 series_order: 7
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-7-benjamin-korporaal-5ngtc/"
 ---
 ### Well, That Wasn't in the Scope of Works!
 
@@ -173,3 +174,7 @@ Our project demobilisation continues!
 Although our project manager has just lost a rather substantial portion of his project assets.
 
 😬
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-7-benjamin-korporaal-5ngtc/).*

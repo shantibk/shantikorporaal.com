@@ -3,6 +3,7 @@ title: "THE ODYSSEY: An Extended Project Demobilisation: Part 8"
 date: 2026-12-29T10:30:00+11:00
 series: ["The Odyssey"]
 series_order: 8
+linkedinURL: "https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-8-benjamin-korporaal-wxbec/"
 ---
 ### Same Process. Different Conversation.
 
@@ -143,3 +144,7 @@ And all without having to build another raft.
 Yet.
 
 😂
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/odyssey-extended-project-demobilisation-part-8-benjamin-korporaal-wxbec/).*

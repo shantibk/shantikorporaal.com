@@ -1,6 +1,7 @@
 ---
 title: "A Step Backwards? Depends Which Direction You’re Measuring."
 date: 2026-12-30T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/step-backwards-depends-which-direction-youre-benjamin-korporaal-q09pc/"
 ---
 I was 34, everything about my life had changed, and I needed a job.
 
@@ -132,3 +133,7 @@ How good is that?!
 So, was becoming a coordinator a step backwards?
 
 I suppose that depends on which direction you’re measuring.
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/step-backwards-depends-which-direction-youre-benjamin-korporaal-q09pc/).*

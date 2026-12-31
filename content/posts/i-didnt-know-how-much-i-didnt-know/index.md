@@ -1,6 +1,7 @@
 ---
 title: "I Didn't Know How Much I Didn't Know."
 date: 2026-12-31T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/i-didnt-know-how-much-shanti-benjamin-korporaal-egj5c/"
 ---
 I was 18 years old, interviewing for a job at a telecommunications company, and I knew very little about telecommunications.
 
@@ -91,3 +92,7 @@ The tools available to me have certainly improved.
 But perhaps the most valuable skill I've developed isn't finding answers.
 
 It's recognising when there might be a question I haven't thought to ask.
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/i-didnt-know-how-much-shanti-benjamin-korporaal-egj5c/).*

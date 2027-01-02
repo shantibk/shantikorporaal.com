@@ -1,6 +1,7 @@
 ---
 title: "Software Implementation on My Face"
 date: 2027-01-02T10:30:00+11:00
+linkedinURL: "https://www.linkedin.com/pulse/software-implementation-my-face-shanti-benjamin-korporaal-oa0pc/"
 ---
 At 37, I booked myself a makeup lesson.
 
@@ -96,3 +97,7 @@ I'm thinking about booking another lesson.
 Who knew my face would require an ongoing customer success strategy?
 
 🤣
+
+---
+
+*Originally published on [LinkedIn](https://www.linkedin.com/pulse/software-implementation-my-face-shanti-benjamin-korporaal-oa0pc/).*
